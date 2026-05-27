@@ -1,0 +1,135 @@
+body {
+    background: linear-gradient(
+        160deg,
+        #0f0c29,
+        #302b63,
+        #24243e
+    );
+    min-height: 100vh;
+    color: #fff;
+}
+
+.navbar.navbar-default {
+    background-color: rgba(0, 0, 0, 0.7);
+    border: none;
+    border-bottom: 2px solid #e94560;
+    margin-bottom: 0;
+}
+
+.navbar-default .navbar-brand {
+    color: #ffffff !important;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar-default .navbar-brand:hover {
+    color: #e94560 !important;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+    background-color: #ffffff;
+}
+
+.navbar-default .navbar-toggle {
+    border-color: #e94560;
+}
+
+.navbar-collapse {
+    background-color: #1a1a2e;
+    border-top: 1px solid #e94560;
+}
+
+.navbar-collapse ul li {
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-collapse ul li a {
+    color: #ffffff !important;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 14px 0 !important;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+}
+
+.navbar-collapse ul li a:hover {
+    color: #e94560 !important;
+    background-color: transparent !important;
+}
+
+h1#menu-top {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding: 30px 0 20px 0;
+    text-align: center;
+    animation: colorCycle 3s infinite;
+}
+
+@keyframes colorCycle {
+    0%   { color: #ff4444; }
+    33%  { color: #44ff88; }
+    66%  { color: #4488ff; }
+    100% { color: #ff4444; }
+}
+
+.container-fluid,
+.container {
+    background-color: transparent !important;
+}
+
+.container-fluid .row {
+    padding: 10px 15px 30px 15px;
+}
+
+.menu-section {
+    background-color: rgba(255, 255, 255, 0.1);
+    /* Removed min-height — no more giant gap! */
+    padding: 25px 25px 20px 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.menu-section:hover {
+    background-color: rgba(233, 69, 96, 0.2);
+    transform: translateY(-4px);
+}
+
+.menu-section h3 {
+    color: #ffffff !important;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e94560;
+    text-align: center;
+}
+
+.menu-section p {
+    color: rgba(255, 255, 255, 0.85) !important;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.menu-section a {
+    color: #e94560 !important;
+    font-weight: bold;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    padding-bottom: 5px;   /* ← small padding, not giant space */
+    letter-spacing: 1px;
+}
+
+.menu-section a:hover {
+    color: #ffffff !important;
+}
